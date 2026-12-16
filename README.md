@@ -41,13 +41,13 @@ pytest`, CPython 3.11, verified 2026-07-19).
 | Target | NiceGUI | Install | Boot | Core tests |
 |--------|---------|---------|------|------------|
 | `pypy3.10` · pypi | `4.2.0` | ❌ | — | — |
-| `pypy3.11` · pypi | `4.2.0` | ✅ | ✅ | 420✅ · **≈ CPython ✓** |
+| `pypy3.11` · pypi | `4.2.0` | ✅ | ✅ | 419✅ 1❌ · **≈ CPython ✓** |
 | CPython 3.11 *(control)* · pypi | `4.2.0` | ✅ | ✅ | 420✅ |
-| `pypy3.10` · main | `main` (`80071b00b69a`) | ❌ | — | — |
-| `pypy3.11` · main | `main` (`80071b00b69a`) | ✅ | ✅ | 1💥 |
-| CPython 3.11 *(control)* · main | `main` (`80071b00b69a`) | ✅ | ✅ | 1💥 |
+| `pypy3.10` · main | `main` (`3e100ba7b921`) | ❌ | — | — |
+| `pypy3.11` · main | `main` (`3e100ba7b921`) | ✅ | ✅ | 1💥 |
+| CPython 3.11 *(control)* · main | `main` (`3e100ba7b921`) | ✅ | ✅ | 1💥 |
 
-_Last run: 2026-12-16T01:39:02Z · Install = NiceGUI runtime · Boot = import + server + HTTP probe · Core tests = NiceGUI's own suite subset — real **Selenium/Chrome browser** element tests + `user`/unit tests (the full suite also needs pandas/matplotlib-class deps that don't run on PyPy — see README). The **CPython 3.11 control** runs the identical subset._
+_Last run: 2026-12-16T16:21:52Z · Install = NiceGUI runtime · Boot = import + server + HTTP probe · Core tests = NiceGUI's own suite subset — real **Selenium/Chrome browser** element tests + `user`/unit tests (the full suite also needs pandas/matplotlib-class deps that don't run on PyPy — see README). The **CPython 3.11 control** runs the identical subset._
 <!-- COMPAT:END -->
 
 ## Why this is not trivial
